@@ -10,12 +10,12 @@
     <form>
       <!--
         Wishlist
-        Who are you
-        Where to send
-        what do you want
-        color, size, how many
+        Who are you *
+        Where to send *
+        what do you want *
+        color, size, how many *
         Other wishes
-        reset submit
+        reset submit *
         -->
       <fieldset>
         <legend>Your information</legend>
@@ -54,7 +54,15 @@
           id="password"
           placeholder="Password (Letters only!)"
           pattern="[A-Za-z]"
+        /><br />
+        <label for="shipping">Your address:</label><br />
+        <input
+          type="text"
+          name="shipping"
+          id="shipping"
+          placeholder="North Pole Street 1"
         /><br /><br />
+        <br />
         <input type="submit" value="Click here" />
         <input type="reset" value="Reset wishlist" />
       </fieldset>
@@ -86,7 +94,18 @@
         <input type="checkbox" name="guitar" id="explorer" />
         <label for="explorer">Explorer</label><br />
         <input type="checkbox" name="guitar" id="jazz" />
-        <label for="jazz">Jazzmaster</label><br />
+        <label for="jazz">Jazzmaster</label><br /><br />
+        <label for="freetext">Other wishes:</label><br />
+        <textarea
+          name="freetext"
+          id="freetext"
+          placeholder="Knit socks, mousepad, bedsheets"
+        ></textarea
+        ><br />
+        <!--   rows="10"
+          cols="50" -->
+        <label for="size">What size?</label><br />
+        <input type="range" name="size" id="size" min="35" max="47" />
       </fieldset>
     </form>
   </body>

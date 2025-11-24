@@ -1,0 +1,107 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: darkred;
+}
+
+fieldset {
+  background-image: linear-gradient(
+    to top right,
+    red,
+    white,
+    red,
+    white,
+    red,
+    white,
+    red,
+    white,
+    red,
+    white
+  );
+  height: 600px;
+  width: 600px;
+  border-top: double 10px red;
+  border-right: double 10px green;
+  border-bottom: double 10px red;
+  border-left: double 10px green;
+}
+legend {
+  font-size: 30px;
+  font-weight: 600;
+  color: rgb(4, 53, 4);
+  font-family: Arial, Helvetica, sans-serif;
+}
+label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  text-decoration: underline;
+  background-color: rgba(255, 255, 255, 0.474);
+  height: 20px;
+  width: 50px;
+  border-radius: 5px;
+}
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+  background-color: lightgreen;
+  height: 30px;
+  width: 250px;
+  border: none;
+  border-radius: 10px;
+  padding-left: 5px;
+  margin: 10px 0;
+}
+input[type="submit"],
+input[type="reset"] {
+  background-color: rgb(165, 57, 57);
+  height: 30px;
+  width: 150px;
+  border: none;
+  border-radius: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  color: white;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: rgb(115, 40, 40);
+  cursor: pointer;
+}
+input::placeholder {
+  color: rgb(51, 51, 51);
+  font-weight: 600;
+  font-style: italic;
+}
+select {
+  height: 30px;
+  width: 250px;
+  background-color: gold;
+}
+input[type="radio"] {
+  height: 50px;
+  width: 50px;
+  background-color: lightgreen;
+  color: red;
+  border-radius: 50%;
+  appearance: none;
+}
+input[type="radio"]:checked {
+  background-color: red;
+  padding: 10px;
+}
+textarea {
+  background-color: darkgreen;
+  color: black;
+  font-size: 18px;
+  width: 250px;
+  height: 100px;
+}
+textarea::placeholder {
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+}
