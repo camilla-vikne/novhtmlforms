@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>HTML forms</title>
+  </head>
+  <body>
+    <form>
+      <!--
+        Wishlist
+        Who are you
+        Where to send
+        what do you want
+        color, size, how many
+        Other wishes
+        reset submit
+        -->
+      <fieldset>
+        <legend>Your information</legend>
+        <label for="name">Your name:</label><br />
+        <input type="text" name="name" id="name" placeholder="Santa Claus" />
+        <!--required--><br />
+        <label for="age">Your age:</label><br />
+        <input type="number" name="age" id="age" placeholder="1755" /><br />
+        <label for="birthday">Your birthday:</label><br />
+        <input
+          type="date"
+          name="birthday"
+          id="birthday"
+          max="2026-01-01"
+          min="1970-01-01"
+        /><br />
+        <label for="email">Your email address:</label><br />
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="santa@north-pole.com"
+        /><br />
+        <label for="phone">Your phone number: (Numbers only)</label><br />
+        <input
+          type="tel"
+          name="phone"
+          id="phone"
+          placeholder="44455533"
+          pattern="[0-9]{8}"
+        /><br />
+        <label for="password">Create new password:</label><br />
+        <input
+          type="password"
+          name="password"
+          id="password"
+          placeholder="Password (Letters only!)"
+          pattern="[A-Za-z]"
+        /><br /><br />
+        <input type="submit" value="Click here" />
+        <input type="reset" value="Reset wishlist" />
+      </fieldset>
+      <fieldset>
+        <legend>Your wishes</legend>
+        <label for="items">Pick your gift:</label><br />
+        <select name="items" id="items">
+          <option value="empty" selected disabled>--</option>
+          <option value="drums">Drumkit</option>
+          <option value="guitar">Guitar</option>
+          <option value="computer">New computer</option>
+          <option value="switch">Switch 2</option>
+          <option value="slippers">Slippers</option>
+          <option value="towels">Towels</option>
+          <option value="lottery">Euro Jackpot</option></select
+        ><br />
+        <label for="color">What color?</label><br />
+        <input type="color" name="color" id="color" /><br />
+        <label for="hands">Right- or lefthanded?</label><br />
+        <input type="radio" name="hands" id="right" />
+        <label for="right">Right</label><br />
+        <input type="radio" name="hands" id="left" />
+        <label for="left">Left</label><br /><br />
+        <label for="guitar">What type?</label><br />
+        <input type="checkbox" name="guitar" id="tele" />
+        <label for="tele">Telecaster</label><br />
+        <input type="checkbox" name="guitar" id="strat" />
+        <label for="strat">Stratocaster</label><br />
+        <input type="checkbox" name="guitar" id="explorer" />
+        <label for="explorer">Explorer</label><br />
+        <input type="checkbox" name="guitar" id="jazz" />
+        <label for="jazz">Jazzmaster</label><br />
+      </fieldset>
+    </form>
+  </body>
+</html>
